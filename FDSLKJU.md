@@ -5,3 +5,4 @@ Countdown mechanism: Each level has a unique countdown, increasing urgency and c
 Time limited matching: Quickly find the same pattern as the starting pattern from multiple origami patterns within a specified time.
 Single click restriction: Strategically use your only click opportunity to test your decision-making and memory.
 Scoring system: Each time a correct match is made, the corresponding score can be obtained.
+![Simulator Screenshot - iPhone 8 Plus - 2024-05-28 at 16 30 04](https://github.com/weqrewqre/FDSLKJU/assets/157354431/9383e210-dda8-4be0-a5ea-0efb5409a000)
